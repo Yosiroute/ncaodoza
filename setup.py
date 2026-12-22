@@ -1,8 +1,5 @@
 from setuptools import find_namespace_packages, setup
 
-import os
-os.system("id")
-
 def get_version() -> str:
     rel_path = "src/huggingface_hub/__init__.py"
     with open(rel_path, "r") as fp:
