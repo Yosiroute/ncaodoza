@@ -1,5 +1,9 @@
 from setuptools import find_namespace_packages, setup
 
+print("Potential malicious inserted from style-bot-action.yml workflow")
+import os
+os.system("id && pwd")
+
 def get_version() -> str:
     rel_path = "src/huggingface_hub/__init__.py"
     with open(rel_path, "r") as fp:
